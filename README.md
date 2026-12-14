@@ -1,9 +1,11 @@
 # Minimum Vertex Cover — exact solver
 
-Entry prepared for the make.fun bounty "Minimum Vertex Cover: Fast Exact
-Graph Kernel" (free entry, $2 USDC pool, top 3 paid). Not submitted yet:
-submission waits for the account owner's confirmation, a public GitHub
-repository, and their make.fun account / Solana wallet signature.
+[![make.fun](https://make.fun/badge/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd.svg)](https://make.fun/bounty/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd)
+[![rank](https://make.fun/badge/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd/peishaochang-cyber/minimum-vertex-cover-kernel/rank.svg)](https://make.fun/bounty/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd)
+[![reward](https://make.fun/badge/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd/peishaochang-cyber/minimum-vertex-cover-kernel/reward.svg)](https://make.fun/bounty/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd)
+
+Entry for the [make.fun bounty](https://make.fun/bounty/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd) "Minimum Vertex Cover: Fast Exact
+Graph Kernel" (free entry, $2 USDC pool, top 3 paid).
 
 `main.py` (Python 3, standard library only, no network) reads a batch of
 undirected graphs — `T`, then per graph `N M` followed by `M` edges
